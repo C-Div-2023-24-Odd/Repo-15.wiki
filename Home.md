@@ -7,7 +7,11 @@
 
 # MEMBERS
   Abhi Patil
+
   Harsh Campli
-  Dhieraj Mugbast 
+
+  Dhieraj Mugbast
+ 
   Khushi Deshanur
+
   Sneha Nayak
