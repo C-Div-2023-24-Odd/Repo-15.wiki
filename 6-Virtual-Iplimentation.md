@@ -1,15 +1,16 @@
-## Circuit Diagram
+#Circuit Diagram
+![Screenshot 2023-11-28 082639](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148176803/586402bd-bf12-460f-bb02-4767e26dac04)
+
   
-![image](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177381/522472d5-8325-443b-bd63-3a531149b166)
+![Screenshot 2023-11-28 083614](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148176803/3154ad63-512c-47ff-9b76-888a112914ce)
 
-![image](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177381/b0fc14ec-f092-494b-b86a-e44f3731f875)
 
-![image](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177381/0cd350ee-dca6-457a-ad88-290aed44f3cb)
+![Screenshot 2023-11-28 083413](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148176803/fac158ba-d57b-4b89-8793-01f81194cc64)
+#Final Circuit
 
-# Final Circuit
+#Final Circuit
 
-![image](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177381/3f54558a-d83e-4291-958a-a9f0a3375e46)
-
+![Screenshot 2023-11-28 083828](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148176803/0048ad5b-ab25-40ce-9945-47d5897580dc)
 
 # Bill of Materials
 
