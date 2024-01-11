@@ -8,7 +8,7 @@
 
   BRANCH- Automation & Robotics
 
- # Harsh Kampli
+ # Harsha Kampli
 
   USN- 01FE23BAR054
 
