@@ -38,3 +38,6 @@
 
 
 ![Screenshot 2023-11-25 114547](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148176803/bbbdfe69-f332-4a84-adb1-d0c4477add44)
+
+#Servo motor
+![WhatsApp Image 2024-01-18 at 14 07 18_9f8be2db](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177986/4115050b-8319-4861-b53f-b55dd3207a5f)
