@@ -39,5 +39,28 @@
 
 ![Screenshot 2023-11-25 114547](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148176803/bbbdfe69-f332-4a84-adb1-d0c4477add44)
 
-#Servo motor
+# SERVO MOTOR
 ![WhatsApp Image 2024-01-18 at 14 07 18_9f8be2db](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177986/4115050b-8319-4861-b53f-b55dd3207a5f)
+
+# BATTERY HOLDER
+![WhatsApp Image 2024-01-18 at 14 07 19_d72fd798](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177986/a9597e27-a4a7-4193-8918-ff7935ba2928)
+
+# ULTRASONIC SENSOR
+![WhatsApp Image 2024-01-18 at 14 07 20_7d73c70f](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177986/3b528a94-bd0b-4636-881b-0fbeed4fc75e)
+
+# IR SENSOR
+![Screenshot 2024-01-18 141530](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177986/f444b019-bebe-4f85-8fba-402ccfe1009f)
+
+# MOTOR AND WHEELS
+![WhatsApp Image 2024-01-18 at 14 07 21_25ce96aa](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177986/8042799e-e50e-4e0f-bb1c-e02000c276e8)
+
+# ARDUINO UNO 
+![WhatsApp Image 2024-01-18 at 14 10 28_b5c4369b](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177986/7d2488ad-bd61-4766-bbaa-808d28cd4fb7)
+
+# CHASSIS
+![WhatsApp Image 2024-01-18 at 14 10 25_bfafb7f7](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177986/d80a4ca8-5fcd-4781-957d-b8224ab53769)
+
+# 3D MODEL
+![WhatsApp Image 2024-01-18 at 14 10 30_985fdd15](https://github.com/C-Div-2023-24-Odd/Repo-15/assets/148177986/945dfb88-bc2e-4ccb-a897-36b2cdc1e2a6)
+
+
